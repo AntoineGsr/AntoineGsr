@@ -75,8 +75,12 @@ def fetch() -> tuple[int, list[list[dict]]]:
         data=json.dumps({"query": QUERY, "variables": {"login": LOGIN}}).encode(),
         headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json", "User-Agent": "profile-readme"},
     )
-    with urllib.request.urlopen(req, timeout=30) as r:
-        cal = json.load(r)["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            cal = json.load(r)["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    except Exception as e:
+        print(f"  GraphQL API failed ({type(e).__name__}): using the public contributions calendar.")
+        return fetch_public()
     weeks = [w["contributionDays"] for w in cal["weeks"]]
     return cal["totalContributions"], weeks
 
