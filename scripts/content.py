@@ -100,6 +100,14 @@ METHOD_OUTRO = "Every AI action is logged, and every technical and product decis
 # Ressources qui exposent la méthode (portfolio, METHOD.resources) : une carte cliquable chacune.
 METHOD_RESOURCES = [
     {
+        "id": "unhobbling",
+        "kind": "Article",
+        "title": "Unhobbling agent harnesses",
+        "source": "Lance Martin · claude.dev",
+        "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+        "why": "The principle behind my skills: give the agent structure without hobbling it.",
+    },
+    {
         "id": "sopra-steria",
         "kind": "Talk · video",
         "title": "Vibe coding : la méthode de Sopra Steria",
@@ -114,14 +122,6 @@ METHOD_RESOURCES = [
         "source": "Michel Domenjoud & Nicolas de Nayer · LaDuckConf",
         "url": "https://www.youtube.com/watch?v=msnQbIQFsw4",
         "why": "How I see software design: simple, proven choices.",
-    },
-    {
-        "id": "unhobbling",
-        "kind": "Article",
-        "title": "Unhobbling agent harnesses",
-        "source": "Lance Martin · claude.dev",
-        "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
-        "why": "The principle behind my skills: give the agent structure without hobbling it.",
     },
 ]
 
