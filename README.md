@@ -32,7 +32,11 @@
 
 <img src="assets/method.svg" width="100%" alt="How I work: agentic development with Claude Code inside a disciplined process. Specs first (SDD), tests up front (TDD), architecture rules checked automatically, functional acceptance before every release. Every AI action is logged, and every technical and product decision is mine.">
 
-<br>
+<p>
+  <a href="https://www.youtube.com/watch?v=ZLALgPO1N0w"><img src="assets/method-sopra-steria.svg" width="32.8%" alt="Talk (video): Vibe coding : la méthode de Sopra Steria, IA Pau. The AI workflow closest to my own."></a>
+  <a href="https://www.youtube.com/watch?v=msnQbIQFsw4"><img src="assets/method-boring-architecture.svg" width="32.8%" alt="Talk (video): The Boring Architecture, Michel Domenjoud and Nicolas de Nayer at LaDuckConf. How I see software design: simple, proven choices."></a>
+  <a href="https://claude.dev/blog/unhobbling-agent-harnesses/"><img src="assets/method-unhobbling.svg" width="32.8%" alt="Article: Unhobbling agent harnesses, Lance Martin on claude.dev. The principle behind my skills: give the agent structure without hobbling it."></a>
+</p>
 
 <a href="https://github.com/AntoineGsr">
   <img src="assets/activity.svg" width="100%" alt="GitHub contributions over the last 12 months">

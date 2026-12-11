@@ -97,6 +97,34 @@ METHOD = [
 ]
 METHOD_OUTRO = "Every AI action is logged, and every technical and product decision is mine."
 
+# Ressources qui exposent la méthode (portfolio, METHOD.resources) : une carte cliquable chacune.
+METHOD_RESOURCES = [
+    {
+        "id": "sopra-steria",
+        "kind": "Talk · video",
+        "title": "Vibe coding : la méthode de Sopra Steria",
+        "source": "IA Pau",
+        "url": "https://www.youtube.com/watch?v=ZLALgPO1N0w",
+        "why": "The AI workflow closest to my own.",
+    },
+    {
+        "id": "boring-architecture",
+        "kind": "Talk · video",
+        "title": "The Boring Architecture",
+        "source": "Michel Domenjoud & Nicolas de Nayer · LaDuckConf",
+        "url": "https://www.youtube.com/watch?v=msnQbIQFsw4",
+        "why": "How I see software design: simple, proven choices.",
+    },
+    {
+        "id": "unhobbling",
+        "kind": "Article",
+        "title": "Unhobbling agent harnesses",
+        "source": "Lance Martin · claude.dev",
+        "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+        "why": "The principle behind my skills: give the agent structure without hobbling it.",
+    },
+]
+
 SKILLS = [
     ("Product & project", ["Product discovery", "Product management", "Team management", "Requirements gathering",
                            "Scoping", "Roadmapping", "MVP delivery", "Agile / Scrum", "UI/UX", "Figma"]),

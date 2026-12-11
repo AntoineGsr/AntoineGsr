@@ -357,6 +357,36 @@ def method() -> None:
     save("method.svg", s)
 
 
+# ── Ressources de la méthode (une carte cliquable par lien) ─────────────
+def method_resources() -> None:
+    PW, x = 300, 24
+    tw = PW - 2 * x
+    # Même hauteur pour les trois cartes, posées côte à côte dans le README.
+    blocks = [
+        (wrap(r["title"], "serif", 23, tw), wrap(r["source"], "sans", 13, tw), wrap(r["why"], "sans", 13.5, tw))
+        for r in C.METHOD_RESOURCES
+    ]
+    PH = max(74 + len(t) * 27 + len(src) * 19 + 14 + len(why) * 21 for t, src, why in blocks) + 22
+    for r, (title, source, why) in zip(C.METHOD_RESOURCES, blocks):
+        s = Svg(PW, PH, f"{r['title']} ({r['source']})", r["why"])
+        s.card(18)
+        s.add(s.text(x, 38, r["kind"].upper(), "mono", 10.5, white(0.5), tracking=1.2))
+        s.add(icon(ARROW_UR, PW - x - 16, 25, 16, white(0.55)))
+        y = 80
+        for line in title:
+            s.add(s.text(x, y, line, "serif", 23, WHITE, cls="rise"))
+            y += 27
+        y -= 4
+        for line in source:
+            s.add(s.text(x, y, line, "sans", 13, white(0.5), cls="rise", style="animation-delay:.06s"))
+            y += 19
+        y += 14
+        for line in why:
+            s.add(s.text(x, y, line, "sans", 13.5, white(0.68), cls="rise", style="animation-delay:.12s"))
+            y += 21
+        save(f"method-{r['id']}.svg", s)
+
+
 # ── Compétences ─────────────────────────────────────────────────────────
 def skills() -> None:
     cols = 2
@@ -446,6 +476,7 @@ def build_static() -> None:
         product(p)
     experience()
     method()
+    method_resources()
     skills()
     contact()
 
